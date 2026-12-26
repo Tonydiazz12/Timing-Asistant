@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0B0C0E"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="#141619" stroke="#2B303A" stroke-width="6"/>
+  <!-- Outer timing pulley ring -->
+  <circle cx="256" cy="272" r="144" fill="none" stroke="#2D333E" stroke-width="26"/>
+  <circle cx="256" cy="272" r="144" fill="none" stroke="#475060" stroke-width="4" stroke-dasharray="6 14"/>
+  <!-- Inner hub -->
+  <circle cx="256" cy="272" r="56" fill="#1C1F24" stroke="#6C7380" stroke-width="6"/>
+  <circle cx="256" cy="272" r="20" fill="#0B0C0E" stroke="#F59E0B" stroke-width="5"/>
+  <!-- Timing degree arc -->
+  <path d="M 164 134 A 164 164 0 0 1 348 134" fill="none" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+  <!-- Fixed timing pointer -->
+  <polygon points="256,120 242,84 270,84" fill="#F97316"/>
+  <!-- TDC 0-degree notch on pulley -->
+  <line x1="256" y1="128" x2="256" y2="156" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <!-- Crosshair ticks -->
+  <line x1="92" y1="272" x2="128" y2="272" stroke="#6C7380" stroke-width="6" stroke-linecap="round"/>
+  <line x1="384" y1="272" x2="420" y2="272" stroke="#6C7380" stroke-width="6" stroke-linecap="round"/>
+  <line x1="256" y1="398" x2="256" y2="432" stroke="#6C7380" stroke-width="6" stroke-linecap="round"/>
+</svg>

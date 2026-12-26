@@ -1,0 +1,11 @@
+# Local HTTPS development certificates
+cert.pem
+key.pem
+*.pem
+*.key
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
